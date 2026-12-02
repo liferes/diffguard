@@ -1,0 +1,4 @@
+diffguard.exe
+*.exe~
+*.test
+*.out
